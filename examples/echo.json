@@ -1,0 +1,14 @@
+{
+  "claim": "case-17",
+  "quorum": 2,
+  "reports": [
+    {"id":"wire", "at":10, "origin":"desk"},
+    {"id":"bulletin", "at":11, "origin":"desk"},
+    {"id":"local", "at":12, "origin":"lab", "until":60},
+    {"id":"digest", "at":14, "via":["wire","local"]},
+    {"id":"feed1", "at":15, "via":["digest"]},
+    {"id":"feed2", "at":15, "via":["digest"]},
+    {"id":"feed3", "at":16, "via":["bulletin"]}
+  ],
+  "cites": ["feed1","feed2","feed3"]
+}
