@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stemma-cti"
+version = "1.0.0"
+description = "Auditable corroboration paths for threat intelligence"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Xoniademi"}]
+dependencies = []
+
+[project.scripts]
+stemma-cti = "stemma_cti.__main__:main"
+
+[tool.setuptools]
+packages = ["stemma_cti"]
